@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnyLabel — Support</title>
+<style>
+  :root { --fg:#1b1418; --muted:#6a5f66; --bg:#fbf8f9; --panel:#f3edf0; --border:#e8dfe3; --accent:#d1006f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#f5eff2; --muted:#b3a6ad; --bg:#121012; --panel:#1f1a1d; --border:#33292e; --accent:#ff5cab; }
+  }
+  * { box-sizing:border-box; }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--fg);
+    font:16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
+    -webkit-font-smoothing:antialiased; }
+  main { max-width:760px; margin:0 auto; padding:28px 24px 80px; }
+  nav { display:flex; gap:20px; align-items:baseline; flex-wrap:wrap; padding-bottom:18px; margin-bottom:36px;
+    border-bottom:1px solid var(--border); font-size:0.95rem; }
+  nav .app { font-weight:700; color:var(--fg); border:0; margin-right:auto; }
+  nav a { color:var(--muted); border:0; }
+  nav a[aria-current] { color:var(--accent); font-weight:600; }
+  h1 { font-size:2.1rem; line-height:1.2; letter-spacing:-0.02em; margin:0 0 8px; }
+  h2 { font-size:1.25rem; margin:40px 0 10px; letter-spacing:-0.01em; }
+  h3 { font-size:1rem; margin:24px 0 8px; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:0.04em; }
+  .effective { color:var(--muted); font-size:0.95rem; margin:0 0 16px; }
+  hr { border:0; border-top:1px solid var(--border); margin:36px 0; }
+  p, ul { margin:10px 0; }
+  ul { padding-left:22px; }
+  li { margin:6px 0; }
+  a { color:var(--accent); text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--accent) 35%, transparent); }
+  a:hover { border-bottom-color:var(--accent); }
+  strong { font-weight:650; }
+  code { font-family:ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size:0.9em; background:var(--panel);
+    border:1px solid var(--border); padding:1px 6px; border-radius:4px; }
+  footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); color:var(--muted); font-size:0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a class="app" href="index.html">AnyLabel</a><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<h1>AnyLabel — Support</h1>
+<p>Need help with AnyLabel? Write to <strong>mukashi.dev@gmail.com</strong> and we'll get back to you. In the app, Settings → Email support fills in your app and iPhone versions for you, so we can help faster.</p>
+<h2>Printers</h2>
+<p><strong>Which printers does AnyLabel work with?</strong> In the app, open Settings → Printers that work. Each model says whether it <strong>works</strong>, is in <strong>beta</strong> (it prints, but some settings may not work yet), or <strong>can't connect from an iPhone</strong>, and why.</p>
+<p><strong>Why can't some printers connect from an iPhone?</strong> Some printers use Bluetooth Classic, which iPhone apps can reach only when the printer's maker registers each app with Apple, and some makers approve which apps may connect. AnyLabel can't reach those printers; their makers' own apps still can.</p>
+<p><strong>My printer doesn't show up.</strong> Turn it on, keep it close, and close the maker's app, which can hold on to the printer. Check that Bluetooth is on in Control Center and that AnyLabel is allowed in iPhone Settings → Privacy &amp; Security → Bluetooth. If it still doesn't show, tap My printer isn't here: you can search for your model, or ask us to add it, and the app fills in what we need.</p>
+<p><strong>AnyLabel couldn't connect.</strong> Make sure the printer is on, charged and close by, and that it isn't connected to its maker's app or another phone, then tap Try Again. Each failed connection sends us a short report (see Privacy below), so a printer that keeps failing gets looked at.</p>
+<h2>Printing</h2>
+<p><strong>The print is faint, blank, too dark or in the wrong place.</strong> Open Settings → Fix a bad print and pick what your label looks like. Its fixes, including darkness and the print's position, are right there.</p>
+<p><strong>The label size doesn't match my roll.</strong> Printers that read their roll set the size on their own. For any other printer, open it on the Printers tab and set the roll you've loaded. When a design is a different size from the roll, AnyLabel asks before fitting it.</p>
+<p><strong>A barcode or QR code doesn't scan.</strong> AnyLabel checks that every code reads back before you print, and warns when its bars or squares get too thin for your printer. Try a larger label, a shorter code, or less text beside it.</p>
+<p><strong>Printing a shipping label.</strong> Open the label's PDF or picture in AnyLabel from Mail or Files, or tap Share and choose AnyLabel. It finds the label on the page; adjust the crop if you need to, check the size against your roll, and print.</p>
+<p><strong>Printing stopped part way.</strong> AnyLabel tells you which labels printed. Fix the problem, for example load more labels or wake the printer, and tap Try Again: it carries on from the next label and doesn't print the finished ones again.</p>
+<p><strong>Can I lock my iPhone while it prints?</strong> Yes. Longer jobs keep printing and show their progress on the Lock Screen and in the Dynamic Island.</p>
+<p><strong>Can I try AnyLabel without a printer?</strong> Yes. The demo printer shows exactly what would print, dot for dot.</p>
+<h2>Privacy</h2>
+<p><strong>What does AnyLabel send?</strong> Only a short failure report when connecting to a printer or printing goes wrong, so we can fix printer support. It never includes your labels, files or name. Settings → What AnyLabel keeps lists everything the app keeps, and the <a href="privacy.html">Privacy Policy</a> has the details.</p>
+<p><strong>Do I need an account?</strong> No. AnyLabel has no account, no ads and no tracking.</p>
+<h2>Links</h2>
+<ul>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms of Use</a></li>
+</ul>
+<footer>© 2026 Abdullah Al Hadi (Mukashi). AnyLabel.</footer>
+</main>
+</body>
+</html>
