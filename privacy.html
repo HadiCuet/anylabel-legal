@@ -40,7 +40,7 @@
 <nav><a class="app" href="index.html">AnyLabel</a><a href="index.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
 <h1>AnyLabel — Privacy Policy</h1>
 <p class="effective"><strong>Effective date:</strong> December 21, 2026</p>
-<p>AnyLabel is an iPhone app for designing labels and printing them on a Bluetooth label printer you already own: shipping labels, pantry jars, price tags and more. This policy explains, in plain English, what the app keeps and what it sends. The short version: your labels, files and printers stay on your iPhone. The one thing AnyLabel sends us is a failure report when connecting to a printer or printing goes wrong. It goes out on its own, so we can fix printer support, and it never includes what you printed, your files, your name, or anything that identifies you or your iPhone.</p>
+<p>AnyLabel is an iPhone app for designing labels and printing them on a Bluetooth label printer you already own: shipping labels, pantry jars, price tags and more. This policy explains, in plain English, what the app keeps and what it sends. The short version: your labels, files and printers stay on your iPhone. AnyLabel sends us two things, on its own, so we can fix printer support: a failure report when connecting to a printer or printing goes wrong, and once a day a count of how many connections and print jobs worked or failed on each printer model. Neither includes what you printed, your files, your name, or anything that identifies you or your iPhone.</p>
 <hr>
 <h2>1. Who we are</h2>
 <p>AnyLabel is developed and operated by <strong>Abdullah Al Hadi</strong> (publishing as Mukashi) ("we", "us"). For the purposes of the EU/UK/EEA General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA/CPRA), Abdullah Al Hadi is the <strong>data controller</strong> for personal data handled through the app. For any privacy question, contact <strong>mukashi.dev@gmail.com</strong>.</p>
@@ -60,8 +60,8 @@
 <p><strong>Handled on your iPhone.</strong> Checking that the barcodes and QR codes on a label scan, finding the label on a shipping-label page, and checking for text too small to print all happen on your iPhone, with Apple's Vision framework. Nothing is uploaded for it.</p>
 <p><strong>On your Lock Screen.</strong> A longer print job shows its progress on the Lock Screen and in the Dynamic Island, with the design's name and the printer's name. It's shown on your iPhone only, and anyone who can see your Lock Screen can see it while the job runs and for up to 15 minutes after it finishes.</p>
 <hr>
-<h2>3. Failure reports: the one thing sent to us</h2>
-<p>AnyLabel works with printers we don't have in hand, so when one goes wrong on your iPhone, a short report is how we find out and fix it.</p>
+<h2>3. What's sent to us: failure reports and print counts</h2>
+<p>AnyLabel works with printers we don't have in hand, so when one goes wrong on your iPhone, a short report is how we find out and fix it, and a daily count tells us how often each printer works.</p>
 <p><strong>When.</strong> A report goes out when connecting to a printer or a print job ends in a failure you see (the printer can't be reached, stops answering, loses the connection, runs out of labels, or sends a reply the app doesn't understand), or when a dropped connection comes back on its own. Never when Bluetooth is off or not allowed, when you cancel, or when you use the demo printer. At most one report per connection or print job, and at most 10 a day.</p>
 <p><strong>Automatically.</strong> The report is sent on its own, without asking first, and there's no setting to turn it off: it holds nothing that identifies you, and it's how printers we don't own get fixed. If it can't be sent right away, for example while you're offline, it waits on your iPhone for up to 7 days (at most 20 reports) and goes later. Where the GDPR applies, we rely on our legitimate interest in making AnyLabel work with your printer.</p>
 <p><strong>What a report holds:</strong></p>
@@ -75,7 +75,8 @@
 <li>When the report was made, and a random ID made for that report alone.</li>
 </ul>
 <p><strong>What a report never holds:</strong> the text, barcodes, QR codes or images on your labels; your files or their names; the name you gave your printer, its Bluetooth identifier, or the serial number in its Bluetooth name; the names of other Bluetooth devices nearby (if you try to connect to a device AnyLabel doesn't know, only the Bluetooth services it advertises); system error messages, which can contain file paths (only their error codes); any install, device or advertising identifier; your name, email address, contacts or location.</p>
-<p><strong>Where it goes.</strong> Reports travel over HTTPS to our own service on Google Cloud (Cloud Run and Cloud Storage, in the United States). They're stored in a private bucket that only we can read, and deleted automatically 90 days after they arrive. The service's request logs, which would record your IP address, are switched off, so your IP address isn't kept with a report. We use reports only to find and fix problems with printers. On the App Store, this is listed as Other Diagnostic Data, not linked to you and not used for tracking.</p>
+<p><strong>Print counts.</strong> After a day you used a printer, AnyLabel sends a count for that day, so we can tell a printer that often fails from one that's simply popular. It holds the date, the app's version and build, and the iOS version; for each printer model and firmware version you used that day, how many print jobs started, finished, failed and were cancelled, how many times the connection dropped during a job, and how many labels printed; for each model, how many connections worked and failed; and a random ID made for that count alone. Nothing else: not your iPhone's model, not what you printed or your printers' names, and no identifier. Jobs stopped because Bluetooth is off or not allowed, and the demo printer, aren't counted. A count is sent on its own like a report, goes once the day is over (the next time AnyLabel runs), and if it can't be sent, waits on your iPhone for up to 7 days.</p>
+<p><strong>Where it goes.</strong> Reports and counts travel over HTTPS to our own service on Google Cloud (Cloud Run and Cloud Storage, in the United States). They're stored in a private bucket that only we can read, and deleted automatically 90 days after they arrive. The service's request logs, which would record your IP address, are switched off, so your IP address isn't kept with them. We use them only to find and fix problems with printers. On the App Store, this is listed as Other Diagnostic Data, not linked to you and not used for tracking.</p>
 <hr>
 <h2>4. When you email us</h2>
 <p>Some screens open an email to us in your Mail app. You see everything before you send it, and you can change or remove any of it:</p>
@@ -95,28 +96,28 @@
 <p>The app does not ask for your location, contacts, camera, microphone or notifications.</p>
 <hr>
 <h2>6. What AnyLabel doesn't do</h2>
-<p>No account, no ads, no analytics and no tracking. AnyLabel includes no third-party analytics, advertising or tracking SDK. It uses two open-source logging libraries, LogHub and SwiftyBeaver, only to write the printing log on your iPhone; their sending features are off.</p>
+<p>No account, no ads and no tracking. AnyLabel includes no third-party analytics, advertising or tracking SDK, and the daily print counts (section 3) are the only numbers about its use that it sends, to us alone. It uses two open-source logging libraries, LogHub and SwiftyBeaver, only to write the printing log on your iPhone; their sending features are off.</p>
 <p>AnyLabel is free and has no in-app purchases.</p>
 <p><strong>Crash reports from Apple.</strong> If you share analytics with app developers (iPhone Settings → Privacy &amp; Security → Analytics &amp; Improvements), Apple shares crash reports and app usage statistics for AnyLabel with us, without your name or your labels, under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
 <p>We do <strong>not</strong> sell your personal information, and we do not share it for cross-context behavioural advertising (as those terms are defined under the CCPA/CPRA).</p>
 <hr>
 <h2>7. Who we share data with</h2>
-<p>The only third party that receives failure reports is <strong>Google</strong>, which runs the service and storage that keep them (Google Cloud) as our processor, under the <a href="https://cloud.google.com/terms/data-processing-addendum">Google Cloud Data Processing Addendum</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Emails you send us are held by Gmail, also Google. Apple handles app downloads, your iPhone's backups and, if you allow it, crash reports, under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. We may also disclose information where required by valid legal process.</p>
-<p>Failure reports are stored in the <strong>United States</strong>. For users in the EEA, UK or Switzerland, transfers rely on the Standard Contractual Clauses in Google's terms.</p>
+<p>The only third party that receives failure reports and print counts is <strong>Google</strong>, which runs the service and storage that keep them (Google Cloud) as our processor, under the <a href="https://cloud.google.com/terms/data-processing-addendum">Google Cloud Data Processing Addendum</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Emails you send us are held by Gmail, also Google. Apple handles app downloads, your iPhone's backups and, if you allow it, crash reports, under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. We may also disclose information where required by valid legal process.</p>
+<p>Failure reports and print counts are stored in the <strong>United States</strong>. For users in the EEA, UK or Switzerland, transfers rely on the Standard Contractual Clauses in Google's terms.</p>
 <hr>
 <h2>8. How long we keep it</h2>
 <ul>
 <li><strong>On your iPhone</strong>: designs, files and printers until you delete them or delete the app, which removes everything it keeps. History keeps the last 200 prints. The printing log stays under 2 MB, and iOS may clear it at any time.</li>
-<li><strong>Failure reports waiting to be sent</strong>: at most 7 days on your iPhone.</li>
-<li><strong>Failure reports we receive</strong>: deleted automatically 90 days after they arrive.</li>
+<li><strong>Failure reports and print counts waiting to be sent</strong>: at most 7 days on your iPhone. Today's print count stays on your iPhone until the day is over.</li>
+<li><strong>Failure reports and print counts we receive</strong>: deleted automatically 90 days after they arrive.</li>
 <li><strong>Emails</strong>: for as long as we need them to help you; ask us to delete them any time.</li>
 </ul>
 <hr>
 <h2>9. Your rights and choices</h2>
 <ul>
 <li><strong>Delete</strong> a design, a print from history or a printer in the app, or delete the app to remove everything it keeps on your iPhone.</li>
-<li><strong>Failure reports</strong> have no switch, as section 3 explains. The demo printer never sends one.</li>
-<li><strong>Access or erasure</strong> under the GDPR, the CCPA/CPRA or similar laws: email <strong>mukashi.dev@gmail.com</strong>. Failure reports carry no identifier, so we can't tell which ones are yours; if you tell us roughly when the failure happened and the printer's model, we'll find the matching reports and delete them.</li>
+<li><strong>Failure reports and print counts</strong> have no switch, as section 3 explains. The demo printer never sends either.</li>
+<li><strong>Access or erasure</strong> under the GDPR, the CCPA/CPRA or similar laws: email <strong>mukashi.dev@gmail.com</strong>. Failure reports carry no identifier, so we can't tell which ones are yours; if you tell us roughly when the failure happened and the printer's model, we'll find the matching reports and delete them. Print counts hold only numbers for each printer model, so they can't be told apart by person.</li>
 <li><strong>Lodge a complaint</strong> with your local data-protection authority if you're in the EEA, the UK or Switzerland, though we'd appreciate the chance to help first.</li>
 </ul>
 <hr>

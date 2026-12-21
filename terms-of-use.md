@@ -41,9 +41,9 @@ What you design and print is **your content**, kept on your iPhone (see the [Pri
 
 You agree not to use the app for any unlawful purpose, including fake or altered shipping or postage labels, counterfeit or misleading product labels, false prices, or labels that infringe someone else's rights, and not to interfere with, disrupt, or attempt unauthorised access to the app or the service that receives failure reports.
 
-## 8. Failure reports
+## 8. Failure reports and print counts
 
-When connecting to a printer or printing on it fails, AnyLabel sends us a short failure report on its own, so we can fix printer support. It never includes what you printed, your files or your name. The [Privacy Policy](privacy.html) says exactly what a report holds, when it's sent and how long it's kept.
+When connecting to a printer or printing on it fails, AnyLabel sends us a short failure report on its own, and once a day it sends a count of how many connections and print jobs worked or failed on each printer model, so we can fix printer support. Neither includes what you printed, your files or your name. The [Privacy Policy](privacy.html) says exactly what each holds, when it's sent and how long it's kept.
 
 ## 9. Disclaimer & limitation of liability
 

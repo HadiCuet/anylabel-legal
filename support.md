@@ -30,7 +30,7 @@ Need help with AnyLabel? Write to **mukashi.dev@gmail.com** and we'll get back t
 
 ## Privacy
 
-**What does AnyLabel send?** Only a short failure report when connecting to a printer or printing goes wrong, so we can fix printer support. It never includes your labels, files or name. Settings → What AnyLabel keeps lists everything the app keeps, and the [Privacy Policy](privacy.html) has the details.
+**What does AnyLabel send?** A short failure report when connecting to a printer or printing goes wrong, and once a day a count of how many connections and print jobs worked on each printer model, both so we can fix printer support. Neither includes your labels, files or name. Settings → What AnyLabel keeps lists everything the app keeps, and the [Privacy Policy](privacy.html) has the details.
 
 **Do I need an account?** No. AnyLabel has no account, no ads and no tracking.
 

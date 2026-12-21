@@ -2,7 +2,7 @@
 
 **Effective date:** December 21, 2026
 
-AnyLabel is an iPhone app for designing labels and printing them on a Bluetooth label printer you already own: shipping labels, pantry jars, price tags and more. This policy explains, in plain English, what the app keeps and what it sends. The short version: your labels, files and printers stay on your iPhone. The one thing AnyLabel sends us is a failure report when connecting to a printer or printing goes wrong. It goes out on its own, so we can fix printer support, and it never includes what you printed, your files, your name, or anything that identifies you or your iPhone.
+AnyLabel is an iPhone app for designing labels and printing them on a Bluetooth label printer you already own: shipping labels, pantry jars, price tags and more. This policy explains, in plain English, what the app keeps and what it sends. The short version: your labels, files and printers stay on your iPhone. AnyLabel sends us two things, on its own, so we can fix printer support: a failure report when connecting to a printer or printing goes wrong, and once a day a count of how many connections and print jobs worked or failed on each printer model. Neither includes what you printed, your files, your name, or anything that identifies you or your iPhone.
 
 ---
 
@@ -32,9 +32,9 @@ Your designs, history, files and printers are included in your iPhone's backups 
 
 ---
 
-## 3. Failure reports: the one thing sent to us
+## 3. What's sent to us: failure reports and print counts
 
-AnyLabel works with printers we don't have in hand, so when one goes wrong on your iPhone, a short report is how we find out and fix it.
+AnyLabel works with printers we don't have in hand, so when one goes wrong on your iPhone, a short report is how we find out and fix it, and a daily count tells us how often each printer works.
 
 **When.** A report goes out when connecting to a printer or a print job ends in a failure you see (the printer can't be reached, stops answering, loses the connection, runs out of labels, or sends a reply the app doesn't understand), or when a dropped connection comes back on its own. Never when Bluetooth is off or not allowed, when you cancel, or when you use the demo printer. At most one report per connection or print job, and at most 10 a day.
 
@@ -52,7 +52,9 @@ AnyLabel works with printers we don't have in hand, so when one goes wrong on yo
 
 **What a report never holds:** the text, barcodes, QR codes or images on your labels; your files or their names; the name you gave your printer, its Bluetooth identifier, or the serial number in its Bluetooth name; the names of other Bluetooth devices nearby (if you try to connect to a device AnyLabel doesn't know, only the Bluetooth services it advertises); system error messages, which can contain file paths (only their error codes); any install, device or advertising identifier; your name, email address, contacts or location.
 
-**Where it goes.** Reports travel over HTTPS to our own service on Google Cloud (Cloud Run and Cloud Storage, in the United States). They're stored in a private bucket that only we can read, and deleted automatically 90 days after they arrive. The service's request logs, which would record your IP address, are switched off, so your IP address isn't kept with a report. We use reports only to find and fix problems with printers. On the App Store, this is listed as Other Diagnostic Data, not linked to you and not used for tracking.
+**Print counts.** After a day you used a printer, AnyLabel sends a count for that day, so we can tell a printer that often fails from one that's simply popular. It holds the date, the app's version and build, and the iOS version; for each printer model and firmware version you used that day, how many print jobs started, finished, failed and were cancelled, how many times the connection dropped during a job, and how many labels printed; for each model, how many connections worked and failed; and a random ID made for that count alone. Nothing else: not your iPhone's model, not what you printed or your printers' names, and no identifier. Jobs stopped because Bluetooth is off or not allowed, and the demo printer, aren't counted. A count is sent on its own like a report, goes once the day is over (the next time AnyLabel runs), and if it can't be sent, waits on your iPhone for up to 7 days.
+
+**Where it goes.** Reports and counts travel over HTTPS to our own service on Google Cloud (Cloud Run and Cloud Storage, in the United States). They're stored in a private bucket that only we can read, and deleted automatically 90 days after they arrive. The service's request logs, which would record your IP address, are switched off, so your IP address isn't kept with them. We use them only to find and fix problems with printers. On the App Store, this is listed as Other Diagnostic Data, not linked to you and not used for tracking.
 
 ---
 
@@ -80,7 +82,7 @@ The app does not ask for your location, contacts, camera, microphone or notifica
 
 ## 6. What AnyLabel doesn't do
 
-No account, no ads, no analytics and no tracking. AnyLabel includes no third-party analytics, advertising or tracking SDK. It uses two open-source logging libraries, LogHub and SwiftyBeaver, only to write the printing log on your iPhone; their sending features are off.
+No account, no ads and no tracking. AnyLabel includes no third-party analytics, advertising or tracking SDK, and the daily print counts (section 3) are the only numbers about its use that it sends, to us alone. It uses two open-source logging libraries, LogHub and SwiftyBeaver, only to write the printing log on your iPhone; their sending features are off.
 
 AnyLabel is free and has no in-app purchases.
 
@@ -92,17 +94,17 @@ We do **not** sell your personal information, and we do not share it for cross-c
 
 ## 7. Who we share data with
 
-The only third party that receives failure reports is **Google**, which runs the service and storage that keep them (Google Cloud) as our processor, under the [Google Cloud Data Processing Addendum](https://cloud.google.com/terms/data-processing-addendum) and the [Google Privacy Policy](https://policies.google.com/privacy). Emails you send us are held by Gmail, also Google. Apple handles app downloads, your iPhone's backups and, if you allow it, crash reports, under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/). We may also disclose information where required by valid legal process.
+The only third party that receives failure reports and print counts is **Google**, which runs the service and storage that keep them (Google Cloud) as our processor, under the [Google Cloud Data Processing Addendum](https://cloud.google.com/terms/data-processing-addendum) and the [Google Privacy Policy](https://policies.google.com/privacy). Emails you send us are held by Gmail, also Google. Apple handles app downloads, your iPhone's backups and, if you allow it, crash reports, under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/). We may also disclose information where required by valid legal process.
 
-Failure reports are stored in the **United States**. For users in the EEA, UK or Switzerland, transfers rely on the Standard Contractual Clauses in Google's terms.
+Failure reports and print counts are stored in the **United States**. For users in the EEA, UK or Switzerland, transfers rely on the Standard Contractual Clauses in Google's terms.
 
 ---
 
 ## 8. How long we keep it
 
 - **On your iPhone**: designs, files and printers until you delete them or delete the app, which removes everything it keeps. History keeps the last 200 prints. The printing log stays under 2 MB, and iOS may clear it at any time.
-- **Failure reports waiting to be sent**: at most 7 days on your iPhone.
-- **Failure reports we receive**: deleted automatically 90 days after they arrive.
+- **Failure reports and print counts waiting to be sent**: at most 7 days on your iPhone. Today's print count stays on your iPhone until the day is over.
+- **Failure reports and print counts we receive**: deleted automatically 90 days after they arrive.
 - **Emails**: for as long as we need them to help you; ask us to delete them any time.
 
 ---
@@ -110,8 +112,8 @@ Failure reports are stored in the **United States**. For users in the EEA, UK or
 ## 9. Your rights and choices
 
 - **Delete** a design, a print from history or a printer in the app, or delete the app to remove everything it keeps on your iPhone.
-- **Failure reports** have no switch, as section 3 explains. The demo printer never sends one.
-- **Access or erasure** under the GDPR, the CCPA/CPRA or similar laws: email **mukashi.dev@gmail.com**. Failure reports carry no identifier, so we can't tell which ones are yours; if you tell us roughly when the failure happened and the printer's model, we'll find the matching reports and delete them.
+- **Failure reports and print counts** have no switch, as section 3 explains. The demo printer never sends either.
+- **Access or erasure** under the GDPR, the CCPA/CPRA or similar laws: email **mukashi.dev@gmail.com**. Failure reports carry no identifier, so we can't tell which ones are yours; if you tell us roughly when the failure happened and the printer's model, we'll find the matching reports and delete them. Print counts hold only numbers for each printer model, so they can't be told apart by person.
 - **Lodge a complaint** with your local data-protection authority if you're in the EEA, the UK or Switzerland, though we'd appreciate the chance to help first.
 
 ---
