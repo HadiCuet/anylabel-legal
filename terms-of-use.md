@@ -1,6 +1,6 @@
 # AnyLabel — Terms of Use
 
-**Effective date:** December 21, 2026
+**Effective date:** December 23, 2026
 
 These terms govern your use of the AnyLabel app for iPhone. In short: AnyLabel helps you design labels and print them on a label printer you own. You're responsible for what you print and for checking it before you rely on it, and AnyLabel can't promise that every printer works or that every label scans.
 
@@ -12,7 +12,7 @@ These Terms of Use are a legal agreement between you and **Abdullah Al Hadi** (p
 
 ## 2. What AnyLabel is (and isn't)
 
-AnyLabel is a tool for designing labels, such as shipping labels, food and storage labels, price tags and barcodes, and printing them over Bluetooth on a label printer you already own. It does not sell labels, buy postage, or ship anything, and it is **not** a shipping, postage or carrier service.
+AnyLabel is a tool for designing labels, such as shipping labels, food and storage labels, price tags and barcodes, and printing them on a label printer you already own, over Bluetooth or AirPrint. It does not sell labels, buy postage, or ship anything, and it is **not** a shipping, postage or carrier service.
 
 AnyLabel is **not affiliated with, endorsed by or sponsored by** the makers of the printers it works with. Printer and brand names are trademarks of their owners, and the app uses them only to say which printers AnyLabel works with.
 
@@ -26,7 +26,7 @@ AnyLabel is free to download and use, and it has no in-app purchases. If we add 
 
 ## 5. Printers
 
-Which printers AnyLabel works with is listed in the app (Settings → Printers that work). A model marked **Beta** prints, but some of its settings may not work yet. Some printers can't connect to iPhone apps at all unless their maker allows it, and AnyLabel can't reach those. Printers differ by model, firmware and region, and a printer maker can change its printer in a way that stops AnyLabel from working with it, so we can't promise that a particular printer works or keeps working. Follow your printer maker's instructions for the printer, its labels and its care: we're not responsible for damage to printers, print heads or label supplies.
+Which printers AnyLabel works with is listed in the app (Settings → Printers that work). A model marked **Beta** prints, but some of its settings may not work yet. Some printers can't connect to iPhone apps at all unless their maker allows it, and AnyLabel can't reach those. A printer with AirPrint prints through iOS, so how a label comes out also depends on the printer's own settings, such as its label size and darkness. Printers differ by model, firmware and region, and a printer maker can change its printer in a way that stops AnyLabel from working with it, so we can't promise that a particular printer works or keeps working. Follow your printer maker's instructions for the printer, its labels and its care: we're not responsible for damage to printers, print heads or label supplies.
 
 ## 6. Your labels & responsibilities
 
@@ -43,7 +43,7 @@ You agree not to use the app for any unlawful purpose, including fake or altered
 
 ## 8. Failure reports and print counts
 
-When connecting to a printer or printing on it fails, AnyLabel sends us a short failure report on its own, and once a day it sends a count of how many connections and print jobs worked or failed on each printer model, so we can fix printer support. Neither includes what you printed, your files or your name. The [Privacy Policy](privacy.html) says exactly what each holds, when it's sent and how long it's kept.
+When connecting to a Bluetooth printer or printing on it fails, AnyLabel sends us a short failure report on its own, and once a day it sends a count of how many connections and print jobs worked or failed on each printer model, so we can fix printer support. Neither includes what you printed, your files or your name. The [Privacy Policy](privacy.html) says exactly what each holds, when it's sent and how long it's kept.
 
 ## 9. Disclaimer & limitation of liability
 
