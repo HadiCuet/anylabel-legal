@@ -1,7 +1,7 @@
 # AnyLabel Legal
 
-Support, privacy and terms pages for the **AnyLabel** iPhone app, which prints labels on the label printer people
-already own, over Bluetooth or AirPrint.
+Support, privacy and terms pages for the **AnyLabel** app for iPhone and Mac, which prints labels on the label printer
+people already own, over Bluetooth, AirPrint or, on a Mac, a printer set up there.
 
 - **Support:** <https://hadicuet.github.io/anylabel-legal/>
 - **Privacy Policy:** <https://hadicuet.github.io/anylabel-legal/privacy.html>

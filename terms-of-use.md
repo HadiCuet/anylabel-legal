@@ -1,8 +1,8 @@
 # AnyLabel — Terms of Use
 
-**Effective date:** December 23, 2026
+**Effective date:** December 24, 2026
 
-These terms govern your use of the AnyLabel app for iPhone. In short: AnyLabel helps you design labels and print them on a label printer you own. You're responsible for what you print and for checking it before you rely on it, and AnyLabel can't promise that every printer works or that every label scans.
+These terms govern your use of the AnyLabel app for iPhone and Mac. In short: AnyLabel helps you design labels and print them on a label printer you own. You're responsible for what you print and for checking it before you rely on it, and AnyLabel can't promise that every printer works or that every label scans.
 
 ---
 
@@ -12,7 +12,7 @@ These Terms of Use are a legal agreement between you and **Abdullah Al Hadi** (p
 
 ## 2. What AnyLabel is (and isn't)
 
-AnyLabel is a tool for designing labels, such as shipping labels, food and storage labels, price tags and barcodes, and printing them on a label printer you already own, over Bluetooth or AirPrint. It does not sell labels, buy postage, or ship anything, and it is **not** a shipping, postage or carrier service.
+AnyLabel is a tool for designing labels, such as shipping labels, food and storage labels, price tags and barcodes, and printing them on a label printer you already own: over Bluetooth, over AirPrint or, on a Mac, on a printer set up there. It does not sell labels, buy postage, or ship anything, and it is **not** a shipping, postage or carrier service.
 
 AnyLabel is **not affiliated with, endorsed by or sponsored by** the makers of the printers it works with. Printer and brand names are trademarks of their owners, and the app uses them only to say which printers AnyLabel works with.
 
@@ -26,13 +26,13 @@ AnyLabel is free to download and use, and it has no in-app purchases. If we add 
 
 ## 5. Printers
 
-Which printers AnyLabel works with is listed in the app (Settings → Printers that work). A model marked **Beta** prints, but some of its settings may not work yet. Some printers can't connect to iPhone apps at all unless their maker allows it, and AnyLabel can't reach those. A printer with AirPrint prints through iOS, so how a label comes out also depends on the printer's own settings, such as its label size and darkness. Printers differ by model, firmware and region, and a printer maker can change its printer in a way that stops AnyLabel from working with it, so we can't promise that a particular printer works or keeps working. Follow your printer maker's instructions for the printer, its labels and its care: we're not responsible for damage to printers, print heads or label supplies.
+Which printers AnyLabel works with is listed in the app (Settings → Printers that work, or Help → Printers That Work on a Mac). A model marked **Beta** prints, but some of its settings may not work yet. Some printers accept only apps their maker allows, and AnyLabel can't reach those over Bluetooth. A printer with AirPrint prints through iOS, and one set up on your Mac through macOS and the printer's driver, so how a label comes out there also depends on the printer's own settings, such as its label size and darkness. Printers differ by model, firmware and region, and a printer maker can change its printer in a way that stops AnyLabel from working with it, so we can't promise that a particular printer works or keeps working. Follow your printer maker's instructions for the printer, its labels and its care: we're not responsible for damage to printers, print heads or label supplies.
 
 ## 6. Your labels & responsibilities
 
-What you design and print is **your content**, kept on your iPhone (see the [Privacy Policy](privacy.html)). You are responsible for:
+What you design and print is **your content**, kept on your iPhone or Mac (see the [Privacy Policy](privacy.html)). You are responsible for:
 
-- **Checking what you print** before you rely on it: addresses, prices, dates, barcodes and QR codes. AnyLabel checks that codes read back on your iPhone and warns when a code may be too small to scan, but it can't promise that every scanner reads every label.
+- **Checking what you print** before you rely on it: addresses, prices, dates, barcodes and QR codes. AnyLabel checks that codes read back on your device and warns when a code may be too small to scan, but it can't promise that every scanner reads every label.
 - **Shipping labels**: using labels from your carrier or marketplace as their rules require, at a size and print quality they accept, and checking that they scan. We're not responsible for a parcel that is delayed, misrouted or refused.
 - **Food and other regulated labels**: the dates, ingredients, allergens and other details you print, and meeting the rules that apply to them. AnyLabel prints what you enter; it doesn't check it against any law or standard.
 - **Your right to print it**: logos, trademarks and other content you add to a label.
